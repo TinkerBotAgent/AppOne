@@ -1,0 +1,14 @@
+# Netlify redirects for TinkerBot Agency integration
+# This file handles routing for the /app/P1 subdirectory
+
+# API routes
+/app/P1/api/* /app/P1/api/:splat 200
+
+# Static assets
+/app/P1/_next/static/* /app/P1/_next/static/:splat 200
+
+# Main app routes
+/app/P1/* /app/P1/:splat 200
+
+# Fallback for root
+/* /index.html 200
